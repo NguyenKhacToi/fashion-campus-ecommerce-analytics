@@ -208,6 +208,12 @@ Analyzes traffic distribution and user engagement across Mobile and Web, alongsi
 
 ## 9. Power BI Dashboard
 
+The interactive Power BI report is available for download:
+
+[Download Fashion Campus Analytics (.pbix)](https://drive.google.com/file/d/12hsSwaU-EjW8Mq8YyvlfFHLnggMLEwT4/view?usp=sharing)
+
+To explore the dashboard, download the PBIX file and open it using Power BI Desktop.
+
 The final Power BI dashboard consists of four interactive pages.
 
 | Page | Main Focus |
