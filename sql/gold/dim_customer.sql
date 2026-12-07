@@ -38,7 +38,7 @@ select
                     and extract(day from first_join_date) < extract(day from birthdate))
               then 1
               else 0
-            end between 15 and 27
+            end between 15 and 17
     then '15-17'
 
     when date_diff(first_join_date, birthdate,year)

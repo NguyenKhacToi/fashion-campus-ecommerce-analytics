@@ -25,3 +25,6 @@ Thumbs.db
 
 # Google Cloud credentials
 config/*.json
+
+# Power BI files
+*.pbix
