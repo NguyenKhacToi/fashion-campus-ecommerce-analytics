@@ -222,8 +222,8 @@ developed using Power BI.
 #### 3. Product Performance
 ![Product Performance](docs/images/product_performance.png)
 
-#### 4. Customer Analysis
-![Customer Analysis](docs/images/customer_analysis.png)
+#### 4. Customer Value
+![Customer Value](docs/images/customer_value.png)
 
 #### 5. Channel Performance
 ![Channel Performance](docs/images/channel_performance.png)
