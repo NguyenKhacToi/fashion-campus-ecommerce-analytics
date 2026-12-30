@@ -217,12 +217,18 @@ A comprehensive 20-slide report covering the business context, data preparation,
 ### 9.2. Power BI Dashboard
 An interactive dashboard consisting of four analytical pages:
 
-- ![Table Of Contents](docs/images/table_of_contents.png)
-- ![Executive Overview](docs/images/executive_overview.png)
-- ![Product Performance](docs/images/product_performance.png)
-- ![Customer Value](docs/images/customer_value.png)
-- ![Channel Performance](docs/images/channel_performance.png)
-- ![Business Glossary](docs/images/business_glossary.png)
+- Table Of Contents:
+![Table Of Contents](docs/images/table_of_contents.png)
+- Executive Overview:
+![Executive Overview](docs/images/executive_overview.png)
+- Product Performance:
+![Product Performance](docs/images/product_performance.png)
+- Customer Value:
+![Customer Value](docs/images/customer_value.png)
+- Channel Performance:
+![Channel Performance](docs/images/channel_performance.png)
+- Business Glossary:
+![Business Glossary](docs/images/business_glossary.png)
 
 - [Access Power BI Dashboard File](https://drive.google.com/file/d/12hsSwaU-EjW8Mq8YyvlfFHLnggMLEwT4/view?usp=sharing)
 
