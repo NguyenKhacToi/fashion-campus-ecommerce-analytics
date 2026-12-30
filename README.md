@@ -206,40 +206,33 @@ Analyzes traffic distribution and user engagement across Mobile and Web, alongsi
 
 > **Channel scope:** Mobile and Web represent access platforms, not marketing acquisition channels.
 
-## 9. Power BI Dashboard
+## 9. Project Deliverables
 
-The project includes four interactive analytical pages
-developed using Power BI.
+### 9.1. Project Report
+A comprehensive 20-slide report covering the business context, data preparation, analytical methodology, business performance analysis, key findings, and recommendations.
 
-### Dashboard Preview
+- [View Project Report (PDF)](docs/report/Fashion_Campus_Ecommerce_Analytics_Report.pdf)
+- [View Presentation on Canva](https://canva.link/zwt766ccmxauyxk)
 
-#### 1. Table Of Contents
-![Table Of Contents](docs/images/table_of_contents.png)
+### 9.2. Power BI Dashboard
+An interactive dashboard consisting of four analytical pages:
 
-#### 2. Executive Overview
-![Executive Overview](docs/images/executive_overview.png)
+- ![Table Of Contents](docs/images/table_of_contents.png)
+- ![Executive Overview](docs/images/executive_overview.png)
+- ![Product Performance](docs/images/product_performance.png)
+- ![Customer Value](docs/images/customer_value.png)
+- ![Channel Performance](docs/images/channel_performance.png)
+- ![Business Glossary](docs/images/business_glossary.png)
 
-#### 3. Product Performance
-![Product Performance](docs/images/product_performance.png)
-
-#### 4. Customer Value
-![Customer Value](docs/images/customer_value.png)
-
-#### 5. Channel Performance
-![Channel Performance](docs/images/channel_performance.png)
-
-#### 6. Business Glossary
-![Business Glossary](docs/images/business_glossary.png)
-
-### Download Power BI Report
-
-For a deeper exploration of the data model, DAX measures,
-and interactive features, download the complete PBIX file:
-
-[Download Fashion Campus Analytics (.pbix)](https://drive.google.com/file/d/12hsSwaU-EjW8Mq8YyvlfFHLnggMLEwT4/view?usp=sharing)
+- [Access Power BI Dashboard File](https://drive.google.com/file/d/12hsSwaU-EjW8Mq8YyvlfFHLnggMLEwT4/view?usp=sharing)
 
 *Note: The PBIX file is approximately 795 MB and requires
 Power BI Desktop to open.*
+
+### 9.3. Source Code & Documentation
+- Python notebooks for data profiling and preparation.
+- SQL scripts for data transformation and analysis.
+- Data model and project documentation.
 
 ## 10. Key Insights
 
@@ -326,11 +319,3 @@ fashion-campus-ecommerce-analytics/
 ```
 
 The repository structure organizes raw and processed data, Python scripts, SQL transformations, Power BI deliverables, and project documentation.
-
-## 14. Project Status
-
-**Status: Dashboard development completed; documentation and portfolio refinement in progress.**
-
-The project has completed its core data analysis and four-page Power BI dashboard.
-
-Further work focuses on refining business insights, documenting analytical decisions, and preparing the final portfolio presentation.
